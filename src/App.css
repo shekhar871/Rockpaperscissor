@@ -1,0 +1,73 @@
+
+.app {
+  text-align: center;
+  padding: 30px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.app h1 {
+  font-size: 40px;
+  color: orange;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px black;
+}
+
+.buttons {
+  background-color:yellow;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.buttons button {
+  margin: 8px;
+  padding: 12px 25px;
+  font-size: 16px;
+  background-color:green;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.buttons button:hover {
+  background-color:black;
+  transform: scale(1.05);
+}
+
+.results {
+  background-color: black;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border: 2px solid grey;
+}
+
+.score {
+  font-size: 18px;
+  color: white;
+  margin: 10px 0;
+}
+
+.streak {
+  font-size: 18px;
+  color:white;
+  margin: 10px 0;
+}
+
+.reset-btn {
+  margin-top: 15px;
+  padding: 12px 30px;
+  font-size: 16px;
+  background-color: red;
+  color: black;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.reset-btn:hover {
+  background-color: orange;
+  transform: scale(1.05);
+}
